@@ -18,7 +18,8 @@ print(f(a, b))
 ```
 
 ## Output
-![Uploading 737227227-c77af92b-74d7-496f-898c-8c778e1f9ac1.png…]()
+<img width="336" height="150" alt="737227227-c77af92b-74d7-496f-898c-8c778e1f9ac1" src="https://github.com/user-attachments/assets/fc0eb8ed-e734-4563-b6b4-efddec075707" />
+
 
 
 
