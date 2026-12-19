@@ -38,7 +38,7 @@ for n in range(rows):
         val = math.comb(n, k)
         print(f"{val} ", end="")
     print()
-    ```
+```
 
 ## Sample Output
 <img width="355" height="206" alt="737230353-5e60b7b4-b63c-488c-88cd-66e4540a10b8" src="https://github.com/user-attachments/assets/4394653f-badd-43cb-b0ee-6736f36638a8" />
