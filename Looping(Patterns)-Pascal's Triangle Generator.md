@@ -41,7 +41,8 @@ for n in range(rows):
     ```
 
 ## Sample Output
-<img width="355" height="206" alt="737230353-5e60b7b4-b63c-488c-88cd-66e4540a10b8" src="https://github.com/user-attachments/assets/8d13b71c-f3fb-4c13-9649-dda2a17df624" />
+<img width="355" height="206" alt="737230353-5e60b7b4-b63c-488c-88cd-66e4540a10b8" src="https://github.com/user-attachments/assets/4394653f-badd-43cb-b0ee-6736f36638a8" />
+
 
 
 ## Result
